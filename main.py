@@ -12,10 +12,12 @@ from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, InlineKeyboardButton, InlineKeyboardMarkup, Message, BufferedInputFile
+from dotenv import load_dotenv
 from PIL import Image, ImageDraw, ImageFont
 
+load_dotenv()
 
-BOT_TOKEN = "8659612914:AAEVU_gNd4ZCjeVdLlRXjGYuZrrPRLTopz8"
+BOT_TOKEN = os.getenv("BOT_TOKEN")
 MAIN_ADMIN = 6991875
 MAIN_ADMINS = {6991875, 5037478748}
 WITHDRAW_LOG_CHAT_ID = -1003992200445
